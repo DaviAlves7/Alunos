@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro de Documentos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Registro de Documentos</h1>
+
+    <form id="formDocumento">
+      <input type="text" id="titulo" placeholder="Título" required>
+      
+      <textarea id="descricao" placeholder="Descrição" required></textarea>
+      
+      <input type="file" id="arquivo" accept="application/pdf,image/*" required>
+      
+      <button type="submit">Cadastrar</button>
+    </form>
+
+    <div id="listaDocumentos"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

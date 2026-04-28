@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <title>Cadastro</title>
+        <link rel="stylesheet" href="style.css">
+
+        <script src="script.js" defer></script> 
+      </head>
+<body>
+
+<h1>Cadastro de Alunos</h1>
+
+<form id="formAluno">
+  <input type="text" id="nome" placeholder="Nome" required>
+  <input type="text" id="matricula" placeholder="Matrícula" required>
+  <input type="file" id="foto" accept="image/*" required>
+  <button type="submit">Cadastrar</button>
+</form>
+
+<button id="limpar">Limpar Registros</button>
+
+<hr>
+
+<div id="listaAlunos"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
